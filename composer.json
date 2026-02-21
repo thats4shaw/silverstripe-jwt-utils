@@ -10,8 +10,8 @@
     }
   ],
   "require": {
-    "firebase/php-jwt": "^6.0.0",
-    "nesbot/carbon": "^2.70.0",
+    "firebase/php-jwt": "^7.0.2",
+    "nesbot/carbon": "^3.11.0",
     "ramsey/uuid": "^4.7.4"
   },
   "require-dev": {
